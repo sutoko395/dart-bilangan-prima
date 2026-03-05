@@ -1,5 +1,6 @@
 import 'dart:io';
 
+//LOGIKA PENGECEKAN BILANGAN PRIMA BOSKU
 void main() {
   List<int> riwayat = [];
   String lanjut = 'y';
