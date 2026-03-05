@@ -1,13 +1,14 @@
 import 'dart:io';
 
 void main() {
+  print("=== PROGRAM CEK BILANGAN PRIMA ===");
   List<int> riwayat = [];
   String lanjut = 'y';
 
   while (lanjut.toLowerCase() == 'y') {
     stdout.write("Masukkan sebuah angka: ");
     int angka = int.parse(stdin.readLineSync()!);
-
+    
     bool prima = true;
 
     if (angka <= 1) {
