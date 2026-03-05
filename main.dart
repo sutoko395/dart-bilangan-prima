@@ -1,5 +1,6 @@
 import 'dart:io';
 
+//FITUR RIWAYAT PENGECEKAN ANGKA
 void main() {
   List<int> riwayat = [];
   String lanjut = 'y';
